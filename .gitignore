@@ -1,0 +1,5 @@
+# Notas internas: nunca al repositorio
+CONTEXT-*.md
+*.aux
+*.log
+.DS_Store

@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magí Garcia Bedós</title>
+  <meta name="description" content="Estudiant d'Enginyeria Informàtica a la UPC, amb un homelab a casa i cap de troncs als Castellers del Foix de Cubelles." data-i18n-attr="content:meta.description">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/PlexSans-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/PlexSans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/idioma.js" defer></script>
+</head>
+<body>
+  <!-- Textos: el catalán está aquí; el castellano y el inglés, en js/idioma.js (mismas claves data-i18n). -->
+  <header class="barra">
+    <a class="marca" href="#inici" aria-label="Inici">magí<span>.dev</span></a>
+    <nav class="menu" aria-label="Seccions" data-i18n-attr="aria-label:nav.label">
+      <a href="#ara" data-i18n="nav.now">Ara</a>
+      <a href="#projectes" data-i18n="nav.projects">Projectes</a>
+      <a href="#homelab">Homelab</a>
+      <a href="#castells" data-i18n="nav.castells">Castells</a>
+      <a href="#formacio" data-i18n="nav.education">Formació</a>
+    </nav>
+    <div class="idiomes" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="ca" aria-pressed="true">CA</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="inici">
+    <!-- Presentación -->
+    <section class="heroi">
+      <div class="heroi-text">
+        <p class="nom">Magí Garcia Bedós</p>
+        <h1><span data-i18n="hero.hello">Hola, soc en</span> <span class="marcador">Magí</span>.</h1>
+        <p class="intro" data-i18n="hero.intro">Estudio Enginyeria Informàtica a la UPC i m'agrada entendre com funcionen les coses per dins, des d'un videojoc en 3D fins al servidor que tinc a casa. Quan no soc davant l'ordinador, segurament estic fent castells.</p>
+        <ul class="xapes">
+          <li class="x-coral"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#location"/></svg>Cubelles</li>
+          <li class="x-groc"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#grad"/></svg><span data-i18n="hero.chip.study">3r d'Informàtica a la UPC</span></li>
+          <li class="x-blau"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#users"/></svg><span data-i18n="hero.chip.castells">Cap de troncs</span></li>
+        </ul>
+        <div class="botons">
+          <a class="boto ple" href="#projectes"><span data-i18n="hero.cta.projects">Mira què faig</span><svg class="ic" aria-hidden="true"><use href="img/icons.svg#arrow"/></svg></a>
+          <a class="boto" href="#contacte" data-i18n="hero.cta.contact">Parlem</a>
+        </div>
+      </div>
+      <div class="foto">
+        <img src="img/foto.jpg" width="480" height="480" alt="Magí menjant-se una secallona en una fira" data-i18n-attr="alt:hero.photo">
+      </div>
+    </section>
+
+    <!-- Cifras clave -->
+    <ul class="xifres" aria-label="Xifres" data-i18n-attr="aria-label:stats.label">
+      <li><strong data-i18n="stats.year.num">3r</strong><span data-i18n="stats.year">curs d'Enginyeria Informàtica</span></li>
+      <li><strong>3</strong><span data-i18n="stats.langs">idiomes: català, castellà i anglès</span></li>
+      <li><strong>24/7</strong><span data-i18n="stats.server">servidor propi a casa</span></li>
+      <li><strong>2023</strong><span data-i18n="stats.castells">primer any com a cap de troncs</span></li>
+    </ul>
+
+    <!-- Mapa de la página -->
+    <nav class="bento" aria-label="Mapa de la pàgina" data-i18n-attr="aria-label:bento.label">
+      <a class="tile t-projectes" href="#projectes">
+        <span class="tile-cap"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#code"/></svg><span class="tile-num">02</span></span>
+        <strong data-i18n="bento.projects.title">Projectes</strong>
+        <span data-i18n="bento.projects.text">Serf, INDI i un CTF, explicats</span>
+        <img src="img/serf-restriccions.jpg" width="1200" height="356" alt="" loading="lazy">
+      </a>
+      <a class="tile t-homelab" href="#homelab">
+        <span class="tile-cap"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#server"/></svg><span class="tile-num">03</span></span>
+        <strong>Homelab</strong>
+        <span data-i18n="bento.homelab.text">El meu servidor de casa, en un esquema</span>
+      </a>
+      <a class="tile t-ara" href="#ara">
+        <span class="tile-cap"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#clock"/></svg><span class="tile-num">01</span></span>
+        <strong data-i18n="bento.now.title">Ara mateix</strong>
+        <span data-i18n="bento.now.text">Què estic aprenent</span>
+      </a>
+      <a class="tile t-castells" href="#castells">
+        <span class="tile-cap"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#users"/></svg><span class="tile-num">04</span></span>
+        <strong>Castells</strong>
+        <span data-i18n="bento.castells.text">Cap de troncs a Cubelles</span>
+      </a>
+      <a class="tile t-formacio" href="#formacio">
+        <span class="tile-cap"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#grad"/></svg><span class="tile-num">05</span></span>
+        <strong data-i18n="bento.edu.title">Formació i CV</strong>
+        <span data-i18n="bento.edu.text">UPC, idiomes i el CV en PDF</span>
+      </a>
+      <a class="tile t-contacte" href="#contacte">
+        <span class="tile-cap"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#envelope"/></svg><span class="tile-num">06</span></span>
+        <strong data-i18n="bento.contact.title">Contacte</strong>
+        <span>info@magigb.dev</span>
+      </a>
+    </nav>
+
+    <!-- Ara mateix -->
+    <section id="ara" class="seccio">
+      <span class="sec-icona"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#clock"/></svg></span>
+      <p class="etiqueta e-groc" data-i18n="now.eyebrow">Desembre 2026</p>
+      <h2 data-i18n="now.title">Ara mateix</h2>
+      <div class="ara">
+        <article class="nota n-groc">
+          <svg class="ic" aria-hidden="true"><use href="img/icons.svg#docker"/></svg>
+          <h3 data-i18n="now.docker.title">Aprenent Docker de debò</h3>
+          <p data-i18n="now.docker.text">Pas a pas i entenent cada línia, amb els serveis que faig servir cada dia al homelab.</p>
+        </article>
+        <article class="nota n-verd">
+          <svg class="ic" aria-hidden="true"><use href="img/icons.svg#shield"/></svg>
+          <h3 data-i18n="now.rootless.title">Blindant el servidor</h3>
+          <p data-i18n="now.rootless.text">El proper pas és passar Docker a mode rootless perquè cap contenidor pugui fer-se administrador.</p>
+        </article>
+        <article class="nota n-coral">
+          <svg class="ic" aria-hidden="true"><use href="img/icons.svg#globe"/></svg>
+          <h3 data-i18n="now.web.title">Aquesta web</h3>
+          <p data-i18n="now.web.text">Feta a mà, sense plantilles. L'aniré omplint a mesura que acabi projectes.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="projectes" class="seccio">
+      <span class="sec-icona"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#code"/></svg></span>
+      <p class="etiqueta e-coral" data-i18n="projects.eyebrow">Coses que he fet</p>
+      <div class="titol-amb-boto">
+        <h2 data-i18n="projects.title">Projectes</h2>
+        <a class="boto" href="https://github.com/Magi-gb"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#github"/></svg><span data-i18n="projects.github">Tot el meu codi a GitHub</span></a>
+      </div>
+
+      <article class="projecte p-blau destacat">
+        <div class="projecte-text">
+          <p class="context" data-i18n="projects.serf.context">Projecte de la UPC amb un client real · 2026</p>
+          <h3 data-i18n="projects.serf.title">Serf: quins plats pot menjar aquesta taula?</h3>
+          <p class="pitch" data-i18n="projects.serf.problem">Un restaurant necessitava saber de seguida quins plats poden menjar els comensals amb al·lèrgies o intoleràncies.</p>
+          <details class="detalls">
+            <summary data-i18n="projects.more">Més detalls</summary>
+            <dl class="parts">
+            <div><dt data-i18n="projects.mine">La meva part</dt><dd data-i18n="projects.serf.mine">Plats, ingredients i restriccions de punta a punta (models, controladors i pantalles), la reclassificació de les restriccions i el primer apartat d'estadístiques, tot amb tests.</dd></div>
+            <div><dt data-i18n="projects.how">Com treballàvem</dt><dd data-i18n="projects.serf.how">Un equip de 7 persones amb històries d'usuari, pull requests i integració contínua a GitHub Actions.</dd></div>
+            </dl>
+          </details>
+          <ul class="etiquetes"><li>Ruby on Rails</li><li>Devise</li><li>Capybara</li><li>GitHub Actions</li></ul>
+          <a class="enllac" href="https://github.com/Magi-gb/Serf-APP"><span data-i18n="projects.code">Veure el codi</span></a>
+        </div>
+        <figure class="captura">
+          <img src="img/serf-restriccions.jpg" width="1200" height="356" loading="lazy" alt="Pantalla de restriccions de Serf, amb la gravetat i els plats afectats per cada al·lèrgia" data-i18n-attr="alt:projects.serf.img">
+        </figure>
+      </article>
+
+      <div class="projectes-dos">
+        <article class="projecte p-lila">
+          <svg class="ic gran" aria-hidden="true"><use href="img/icons.svg#gamepad"/></svg>
+          <p class="context" data-i18n="projects.indi.context">Projecte de la UPC · 2026</p>
+          <h3 data-i18n="projects.indi.title">INDI: fuig del fantasma</h3>
+          <p data-i18n="projects.indi.text">Un laberint en 3D on has de recollir monedes mentre t'empaita un fantasma. Programat en C++ amb Qt i OpenGL, amb shaders GLSL.</p>
+          <ul class="etiquetes"><li>C++</li><li>Qt</li><li>OpenGL</li><li>GLSL</li></ul>
+          <a class="enllac" href="https://github.com/Magi-gb/INDI"><span data-i18n="projects.code">Veure el codi</span></a>
+        </article>
+        <article class="projecte p-verd">
+          <div class="xifra"><span class="gran-num" data-i18n="projects.vilahack.place">4t</span><span data-i18n="projects.vilahack.of">de prop de 50 equips</span></div>
+          <p class="context" data-i18n="projects.vilahack.context">VilaHack · GameDev, UPC-EPSEVG · 2026</p>
+          <h3 data-i18n="projects.vilahack.title">Un CTF de ciberseguretat</h3>
+          <p data-i18n="projects.vilahack.text">En equips de 4, resolent reptes de criptografia i programació.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Homelab -->
+    <section id="homelab" class="seccio">
+      <span class="sec-icona"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#server"/></svg></span>
+      <p class="etiqueta e-verd" data-i18n="homelab.eyebrow">El meu projecte preferit</p>
+      <h2>Homelab</h2>
+      <p class="entradeta" data-i18n="homelab.intro">Un servidor petit a casa on aprenc administració de sistemes, xarxes i Docker amb serveis que faig servir de veritat cada dia.</p>
+
+      <figure class="diagrama" aria-labelledby="diagrama-titol">
+        <figcaption id="diagrama-titol" class="visually-hidden" data-i18n="d.caption">Esquema del homelab</figcaption>
+        <div class="node extern n-blau">
+          <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#laptop"/></svg><svg class="ic" aria-hidden="true"><use href="img/icons.svg#mobile"/></svg></div>
+          <h3 data-i18n="d.devices.title">Els meus dispositius</h3>
+          <p data-i18n="d.devices.text">Portàtil i mòbil</p>
+        </div>
+        <div class="node extern n-blau">
+          <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#telegram"/></svg></div>
+          <h3>Telegram</h3>
+          <p data-i18n="d.telegram.text">On parlo amb l'assistent</p>
+        </div>
+        <div class="connector"><span data-i18n="d.con.tailscale">Tailscale · xarxa privada</span></div>
+        <div class="connector"><span data-i18n="d.con.messages">missatges</span></div>
+        <div class="imac">
+          <div class="imac-cap">
+            <svg class="ic" aria-hidden="true"><use href="img/icons.svg#server"/></svg>
+            <h3 data-i18n="d.imac.title">iMac reaprofitat · Linux Mint · encès 24/7</h3>
+            <p data-i18n="d.imac.text">He triat Linux Mint perquè l'iMac també es fa servir per a ofimàtica, i ha de ser fàcil per a qui no està acostumat a Linux.</p>
+          </div>
+          <div class="node intern n-groc">
+            <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#docker"/></svg></div>
+            <h3 data-i18n="d.docker.title">Contenidors Docker</h3>
+            <ul>
+              <li data-i18n="d.docker.passwords">Gestor de contrasenyes (compatible amb Bitwarden)</li>
+              <li data-i18n="d.docker.mail">Accés al correu per a l'assistent</li>
+            </ul>
+          </div>
+          <div class="node intern n-coral">
+            <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#robot"/></svg></div>
+            <h3 data-i18n="d.assistant.title">Assistent d'IA</h3>
+            <p data-i18n="d.assistant.text">Em resumeix el correu i el calendari. Funciona amb un usuari propi i permisos limitats.</p>
+          </div>
+        </div>
+        <div class="connector"><span data-i18n="d.con.backup">còpia diària xifrada</span></div>
+        <div class="connector buit" aria-hidden="true"></div>
+        <div class="node extern n-verd">
+          <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#cloud"/></svg></div>
+          <h3 data-i18n="d.cloud.title">Núvol</h3>
+          <p data-i18n="d.cloud.text">Les còpies es guarden fora de casa.</p>
+        </div>
+        <div class="node web">
+          <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#globe"/></svg></div>
+          <h3>magigb.dev</h3>
+          <p data-i18n="d.web.text">Aquesta web no és a casa: està a Cloudflare Pages.</p>
+        </div>
+      </figure>
+
+      <h3 class="subtitol-seccio" data-i18n="principles.title">Com hi treballo</h3>
+      <ol class="principis">
+        <li>
+          <h4 data-i18n="principles.docs.title">Ho documento tot</h4>
+          <p data-i18n="principles.docs.text">Tinc una guia del homelab amb esquemes, el manteniment i un pla per si alguna cosa falla.</p>
+        </li>
+        <li>
+          <h4 data-i18n="principles.steps.title">Pas a pas</h4>
+          <p data-i18n="principles.steps.text">Prefereixo entendre cada línia que copiar una configuració que funciona però no sé per què.</p>
+        </li>
+        <li>
+          <h4 data-i18n="principles.security.title">Seguretat des del principi</h4>
+          <p data-i18n="principles.security.text">L'assistent d'IA té un usuari propi i normes escrites, i les còpies de seguretat s'han provat restaurant-les.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Castells -->
+    <section id="castells" class="seccio castells">
+      <div class="castells-text">
+        <span class="sec-icona"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#users"/></svg></span>
+        <p class="etiqueta e-blau" data-i18n="castells.eyebrow">Fora de l'ordinador</p>
+        <h2 data-i18n="castells.title">Castells</h2>
+        <p data-i18n="castells.what">Els castells són torres humanes, una tradició catalana que la UNESCO va declarar Patrimoni Cultural Immaterial de la Humanitat el 2010.</p>
+        <p data-i18n="castells.me">Soc dels Castellers del Foix de Cubelles, la colla de camisa blava. Des del 2023 soc cap de troncs: m'encarrego d'organitzar el tronc del castell.</p>
+        <p data-i18n="castells.team">Un castell només s'aguanta si cadascú fa la seva part i confia en la resta. És la millor escola de treball en equip que conec.</p>
+      </div>
+      <div class="castells-imatge">
+        <img src="img/castell.svg" width="320" height="420" alt="Il·lustració d'un castell: la pinya a baix, el tronc de camises blaves i l'enxaneta a dalt de tot" data-i18n-attr="alt:castells.img">
+      </div>
+    </section>
+
+    <!-- Formación -->
+    <section id="formacio" class="seccio">
+      <span class="sec-icona"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#grad"/></svg></span>
+      <p class="etiqueta e-lila" data-i18n="edu.eyebrow">D'on vinc</p>
+      <div class="titol-amb-boto">
+        <h2 data-i18n="edu.title">Formació</h2>
+        <a class="boto ple" href="cv/Magi-Garcia-Bedos-CV-ca.pdf" data-cv><svg class="ic" aria-hidden="true"><use href="img/icons.svg#download"/></svg><span data-i18n="edu.cv">Descarrega el CV</span></a>
+      </div>
+      <div class="formacio">
+        <div class="fitxa">
+          <svg class="ic" aria-hidden="true"><use href="img/icons.svg#grad"/></svg>
+          <div><h3 data-i18n="edu.degree">Grau en Enginyeria Informàtica</h3><p data-i18n="edu.degree.where">UPC · fent 3r curs</p></div>
+        </div>
+        <div class="fitxa">
+          <svg class="ic" aria-hidden="true"><use href="img/icons.svg#book"/></svg>
+          <div><h3 data-i18n="edu.ict">Acreditació de competències en TIC</h3><p>UOC · 2024</p></div>
+        </div>
+        <div class="fitxa">
+          <svg class="ic" aria-hidden="true"><use href="img/icons.svg#globe"/></svg>
+          <div><h3 data-i18n="edu.languages">Idiomes</h3><p data-i18n="edu.languages.list">Català i castellà (natiu) · anglès B2</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacte" class="seccio contacte">
+      <span class="sec-icona"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#envelope"/></svg></span>
+      <h2 data-i18n="contact.title">Parlem?</h2>
+      <p data-i18n="contact.text">Si busques algú per a pràctiques, tens un projecte o vols saber més de qualsevol cosa d'aquesta pàgina, escriu-me.</p>
+      <div class="botons">
+        <a class="boto ple" href="mailto:info@magigb.dev"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#envelope"/></svg><span>info@magigb.dev</span></a>
+        <a class="boto" href="https://www.linkedin.com/in/magi-gb" rel="me"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#linkedin"/></svg><span>LinkedIn</span></a>
+        <a class="boto" href="https://github.com/Magi-gb" rel="me"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#github"/></svg><span>GitHub</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="peu">
+    <p>© 2026 Magí Garcia Bedós · <span data-i18n="footer.note">Feta a mà, sense galetes ni seguiment.</span></p>
+  </footer>
+</body>
+</html>
