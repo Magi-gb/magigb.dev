@@ -2,7 +2,7 @@
 
 Personal website of Magí Garcia Bedós — [magigb.dev](https://magigb.dev).
 
-Plain static HTML, CSS and JavaScript, no build step and no third-party requests. Hosted on Cloudflare Pages (output directory: `public`).
+Plain static HTML, CSS and JavaScript, no build step and no third-party requests. Hosted on Cloudflare Workers as static assets (`wrangler.jsonc`, directory: `public`).
 
 - `public/index.html` — content in Catalan
 - `public/js/idioma.js` — Spanish and English translations and the language switcher
