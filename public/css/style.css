@@ -122,9 +122,9 @@ h3 { margin: 0 0 10px; font-weight: 600; font-size: 1.25rem; line-height: 1.3; l
 .titol-amb-boto h2 { margin: 0; }
 
 /* Ahora mismo: lista tipo registro */
-.ara { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--linia); }
+.ara { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; border-top: 1px solid var(--linia); }
 .nota { padding: 26px 26px 26px 0; border-bottom: 1px solid var(--linia); }
-.nota + .nota { padding-left: 26px; border-left: 1px solid var(--linia); }
+.nota:nth-child(even) { padding-left: 26px; border-left: 1px solid var(--linia); }
 .nota .ic { font-size: 1.3rem; color: var(--accent); margin-bottom: 14px; }
 .nota h3 { font-size: 1.1rem; }
 .nota p { margin: 0; color: var(--text-2); font-size: .98rem; }
@@ -238,7 +238,7 @@ h3 { margin: 0 0 10px; font-weight: 600; font-size: 1.25rem; line-height: 1.3; l
   .foto { justify-self: start; width: min(70%, 260px); order: -1; margin-bottom: 20px; }
   .projecte.destacat, .projectes-dos, .castells { grid-template-columns: 1fr; }
   .ara, .formacio, .principis { grid-template-columns: 1fr; }
-  .nota, .nota + .nota, .fitxa, .fitxa + .fitxa { padding: 22px 0; border-left: 0; }
+  .nota, .nota:nth-child(even), .fitxa, .fitxa + .fitxa { padding: 22px 0; border-left: 0; }
   .fitxa { border-bottom: 1px solid var(--linia); }
   .principis { gap: 32px; }
   .foto-castells { justify-self: start; width: min(70%, 260px); order: 0; margin-bottom: 20px; }
@@ -326,3 +326,10 @@ h3 { margin: 0 0 10px; font-weight: 600; font-size: 1.25rem; line-height: 1.3; l
   .t-projectes strong { font-size: 1.4rem; }
 }
 @media (max-width: 900px) { .t-formacio, .t-contacte { grid-column: span 1; } }
+
+/* Serf: lista de la metodología */
+.parts dd p { margin: 0 0 8px; }
+.llista-metode { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; font-size: .95rem; }
+.llista-metode li::marker { color: var(--accent); }
+/* Castells: hashtag junto al título */
+.hashtag { font: 600 .9rem/1 var(--mono); letter-spacing: 0; color: var(--blau); vertical-align: middle; margin-left: 10px; white-space: nowrap; }
