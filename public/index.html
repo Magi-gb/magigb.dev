@@ -56,7 +56,7 @@
     <ul class="xifres" aria-label="Xifres" data-i18n-attr="aria-label:stats.label">
       <li><strong data-i18n="stats.year.num">3r</strong><span data-i18n="stats.year">curs d'Enginyeria Informàtica</span></li>
       <li><a class="xifra-enllac" href="https://github.com/Magi-gb?tab=repositories"><strong>5</strong><span data-i18n="stats.repos">repositoris públics a GitHub</span></a></li>
-      <li><strong>24/7</strong><span data-i18n="stats.server">servidor propi a casa</span></li>
+      <li><strong>24/7</strong><span data-i18n="stats.server">servidors propis a casa</span></li>
       <li><strong>2023</strong><span data-i18n="stats.castells">primer any com a cap de troncs</span></li>
     </ul>
 
@@ -71,7 +71,7 @@
       <a class="tile t-homelab" href="#homelab">
         <span class="tile-cap"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#server"/></svg><span class="tile-num">03</span></span>
         <strong>Homelab</strong>
-        <span data-i18n="bento.homelab.text">El meu servidor de casa, en un esquema</span>
+        <span data-i18n="bento.homelab.text">Els meus servidors de casa, en un esquema</span>
       </a>
       <a class="tile t-ara" href="#ara">
         <span class="tile-cap"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#clock"/></svg><span class="tile-num">01</span></span>
@@ -104,12 +104,12 @@
         <article class="nota n-groc">
           <svg class="ic" aria-hidden="true"><use href="img/icons.svg#docker"/></svg>
           <h3 data-i18n="now.docker.title">Aprenent Docker</h3>
-          <p data-i18n="now.docker.text">Pas a pas i entenent cada línia, amb els serveis que faig servir cada dia al homelab.</p>
+          <p data-i18n="now.docker.text">Pas a pas i entenent cada línia. Ja funciona en mode rootless: cap contenidor pot fer-se administrador.</p>
         </article>
         <article class="nota n-verd">
-          <svg class="ic" aria-hidden="true"><use href="img/icons.svg#shield"/></svg>
-          <h3 data-i18n="now.rootless.title">Blindant el servidor</h3>
-          <p data-i18n="now.rootless.text">El proper pas és passar Docker a mode rootless perquè cap contenidor pugui fer-se administrador.</p>
+          <svg class="ic" aria-hidden="true"><use href="img/icons.svg#server"/></svg>
+          <h3 data-i18n="now.server.title">Un segon servidor</h3>
+          <p data-i18n="now.server.text">Un mini PC que estic muntant des de zero amb Ubuntu Server: sense pantalla, accés només amb clau i tallafocs.</p>
         </article>
         <article class="nota">
           <svg class="ic" aria-hidden="true"><use href="img/icons.svg#lobster"/></svg>
@@ -185,42 +185,54 @@
       <span class="sec-icona"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#server"/></svg></span>
       <p class="etiqueta e-verd" data-i18n="homelab.eyebrow">El meu projecte preferit</p>
       <h2>Homelab</h2>
-      <p class="entradeta" data-i18n="homelab.intro">Un servidor petit a casa on aprenc administració de sistemes, xarxes i Docker amb serveis que faig servir de veritat cada dia.</p>
+      <p class="entradeta" data-i18n="homelab.intro">Dos ordinadors petits a casa on aprenc administració de sistemes, xarxes i Docker amb serveis que faig servir de veritat cada dia.</p>
 
       <figure class="diagrama" aria-labelledby="diagrama-titol">
         <figcaption id="diagrama-titol" class="visually-hidden" data-i18n="d.caption">Esquema del homelab</figcaption>
-        <div class="node extern n-blau">
+        <div class="node extern n-blau ample">
           <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#laptop"/></svg><svg class="ic" aria-hidden="true"><use href="img/icons.svg#mobile"/></svg></div>
           <h3 data-i18n="d.devices.title">Els meus dispositius</h3>
-          <p data-i18n="d.devices.text">Portàtil i mòbil</p>
-        </div>
-        <div class="node extern n-blau">
-          <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#telegram"/></svg></div>
-          <h3>Telegram</h3>
-          <p data-i18n="d.telegram.text">On parlo amb l'assistent</p>
+          <p data-i18n="d.devices.text">Portàtil i mòbil: arriben als dos ordinadors.</p>
         </div>
         <div class="connector"><span data-i18n="d.con.tailscale">Tailscale · xarxa privada</span></div>
-        <div class="connector"><span data-i18n="d.con.messages">missatges</span></div>
-        <div class="imac">
-          <div class="imac-cap">
-            <svg class="ic" aria-hidden="true"><use href="img/icons.svg#server"/></svg>
-            <h3 data-i18n="d.imac.title">iMac reaprofitat · Linux Mint · encès 24/7</h3>
-            <p data-i18n="d.imac.text">He triat Linux Mint perquè l'iMac també es fa servir per a ofimàtica, i ha de ser fàcil per a qui no està acostumat a Linux.</p>
+        <div class="connector"><span data-i18n="d.con.tailscale2">Tailscale · i Telegram</span></div>
+        <div class="maquina">
+          <div class="maquina-cap">
+            <svg class="ic" aria-hidden="true"><use href="img/icons.svg#lock"/></svg>
+            <h3 data-i18n="d.imac.title">iMac reaprofitat · Linux Mint · la caixa forta</h3>
+            <p data-i18n="d.imac.text">Hi guardo el més sensible. He triat Linux Mint perquè també es fa servir per a ofimàtica, i ha de ser fàcil per a qui no està acostumat a Linux.</p>
           </div>
           <div class="node intern n-groc">
             <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#docker"/></svg></div>
             <h3 data-i18n="d.docker.title">Contenidors Docker</h3>
             <ul>
               <li data-i18n="d.docker.passwords">Gestor de contrasenyes (compatible amb Bitwarden)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="maquina">
+          <div class="maquina-cap">
+            <svg class="ic" aria-hidden="true"><use href="img/icons.svg#server"/></svg>
+            <h3 data-i18n="d.hp.title">Mini PC · Ubuntu Server · sense pantalla</h3>
+            <p data-i18n="d.hp.text">El servidor principal: hi van els serveis i les proves.</p>
+          </div>
+          <div class="node intern n-groc">
+            <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#docker"/></svg></div>
+            <h3 data-i18n="d.rootless.title">Contenidors Docker rootless</h3>
+            <ul>
               <li data-i18n="d.docker.mail">Accés al correu per a l'assistent</li>
             </ul>
           </div>
           <div class="node intern n-coral">
             <div class="node-icones"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#robot"/></svg></div>
             <h3 data-i18n="d.assistant.title">Assistent d'IA</h3>
-            <p data-i18n="d.assistant.text">Em resumeix el correu i el calendari. Funciona amb un usuari propi i permisos limitats.</p>
+            <p data-i18n="d.assistant.text">Em resumeix el correu i el calendari, i hi parlo per Telegram. Té un usuari propi i normes escrites.</p>
           </div>
         </div>
+        <ul class="separacio">
+          <li class="sep-si"><span class="sep-fletxa" aria-hidden="true">iMac ⟶ mini PC</span><span data-i18n="d.sep.yes">L'iMac pot connectar-se al mini PC.</span></li>
+          <li class="sep-no"><span class="sep-fletxa" aria-hidden="true">mini PC ⟶ iMac</span><span data-i18n="d.sep.no">El mini PC no pot obrir cap connexió cap a l'iMac: separats a propòsit.</span></li>
+        </ul>
         <div class="connector"><span data-i18n="d.con.backup">còpia diària xifrada</span></div>
         <div class="connector buit" aria-hidden="true"></div>
         <div class="node extern n-verd">
@@ -247,7 +259,7 @@
         </li>
         <li>
           <h4 data-i18n="principles.security.title">Seguretat des del principi</h4>
-          <p data-i18n="principles.security.text">L'assistent d'IA té un usuari propi i normes escrites, i les còpies de seguretat s'han provat restaurant-les.</p>
+          <p data-i18n="principles.security.text">L'assistent d'IA viu en una màquina a part i té normes escrites. Pot fer d'administrador, però només quan jo li obro la porta. I les còpies s'han provat restaurant-les.</p>
         </li>
       </ol>
     </section>
